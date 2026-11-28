@@ -43,6 +43,12 @@ Dataset components used:
 6. **Diagnostics:** Review model comparison, feature importance, and product errors.
 7. **Business intelligence:** Export analysis tables and build an interactive dashboard.
 
+## Notebook and outputs
+
+- [Open the Jupyter/Colab notebook](./Intelligent_Retail_Demand_Revenue_Forecasting.ipynb)
+- [Download exported CSV outputs (ZIP)](./retail_forecasting_project_outputs.zip)
+- [Read the detailed project report](./docs/PROJECT_REPORT.md)
+
 ## Dashboard
 
 The report contains:
@@ -82,7 +88,7 @@ The notebook workflow generates:
 - `test_product_errors.csv`
 - `final_model_summary.csv`
 
-These outputs have not yet been committed to this repository.
+The exported CSV results are available in the repository as a ZIP archive: [Download outputs ZIP](./retail_forecasting_project_outputs.zip).
 
 ## Technology stack
 
@@ -97,7 +103,7 @@ These outputs have not yet been committed to this repository.
 
 ## Current repository status
 
-This repository currently contains project documentation. The notebook/source code and exported output files still need to be uploaded to enable full reproduction from GitHub.
+The repository now contains the Colab notebook, project documentation, and exported analysis-output ZIP. The original M5 source dataset files are not bundled; see the notebook for workflow details and dataset requirements.
 
 ## Limitations
 
@@ -109,7 +115,7 @@ This repository currently contains project documentation. The notebook/source co
 
 ## Future improvements
 
-- Upload the notebook and add reproducible setup/run instructions.
+- Add reproducible setup/run instructions and verify notebook execution from a clean runtime.
 - Document model names and exact metrics from notebook outputs.
 - Expand to additional products, stores, and departments.
 - Explore inventory constraints, stockout-aware forecasting, and automated refresh.
